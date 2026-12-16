@@ -1,5 +1,7 @@
 ![Jaya Prakash Pinninti — I find the bugs players hit. Then I build software that holds up.](assets/banner.png)
 
+![I find the bugs players hit. Then I build software that holds up.](assets/typing.svg)
+
 ### Hi, I'm Jaya Prakash Pinninti.
 
 QA tester and software developer from Rajahmundry, India. I test pre-release PC games and
@@ -8,6 +10,8 @@ can act on, and I finish the tools I start.
 
 **Open to junior developer, QA, web and game testing roles.** Open to remote work, on-site
 work, or relocation across India.
+
+![Python](https://img.shields.io/badge/Python-14120f?style=flat-square&logo=python&logoColor=ffd43b) ![TypeScript](https://img.shields.io/badge/TypeScript-14120f?style=flat-square&logo=typescript&logoColor=4d9fff) ![C#](https://img.shields.io/badge/C%23-14120f?style=flat-square&logo=csharp&logoColor=b07ad8) ![React](https://img.shields.io/badge/React-14120f?style=flat-square&logo=react&logoColor=61dafb) ![Electron](https://img.shields.io/badge/Electron-14120f?style=flat-square&logo=electron&logoColor=9feaf9) ![SQLite](https://img.shields.io/badge/SQLite-14120f?style=flat-square&logo=sqlite&logoColor=4fc3f7) ![Playwright](https://img.shields.io/badge/Playwright-14120f?style=flat-square&logo=playwright&logoColor=45ba4b) ![Git](https://img.shields.io/badge/Git-14120f?style=flat-square&logo=git&logoColor=f05032)
 
 ---
 
@@ -24,6 +28,17 @@ work, or relocation across India.
 ### Case files
 
 Seven things I built. Plain words, real screenshots where I have them, and no made-up numbers.
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://prakash4820h.github.io/Portfolio/#case-mometh"><img src="assets/card-mometh.jpg" width="100%" alt="Mometh walkthrough poster"></a><br><sub><b>Mometh</b> · video poster (animated walkthrough, not a screen recording)</sub></td>
+    <td align="center" width="50%"><a href="https://prakash4820h.github.io/Portfolio/#case-actorconnect"><img src="assets/card-actorconnect.jpg" width="100%" alt="ActorConnect walkthrough poster"></a><br><sub><b>ActorConnect</b> · video poster (animated walkthrough, not a screen recording)</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://quick-cart-five-psi.vercel.app"><img src="assets/card-quickcart.jpg" width="100%" alt="QuickCart storefront screenshot"></a><br><sub><b>QuickCart</b> · live storefront screenshot</sub></td>
+    <td align="center" width="50%"><a href="https://prakash4820h.github.io/Portfolio/#case-pixel"><img src="assets/card-pixelart.jpg" width="100%" alt="Pixel art sprite sheet"></a><br><sub><b>Pixel art</b> · sprite sheet (hobby)</sub></td>
+  </tr>
+</table>
 
 | Case file | What it is | Stack | Link |
 | --- | --- | --- | --- |

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="76" viewBox="0 0 960 76" role="img" aria-label="I find the bugs players hit. Then I build software that holds up.">
+  <rect x="0.75" y="0.75" width="958.5" height="74.5" fill="#f6f4ee" stroke="#14120f" stroke-width="1.5"/>
+  <rect x="0" y="0" width="5" height="76" fill="#c92d19"/>
+  <text x="28" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="22" fill="#14120f" textLength="884" lengthAdjust="spacing"><tspan fill="#c92d19" font-weight="700">&gt;</tspan> I find the bugs players hit. Then I build software that holds up.</text>
+  <g>
+    <rect x="24" y="8" width="930" height="60" fill="#f6f4ee"/>
+    <rect x="24" y="8" width="3" height="60" fill="#c92d19"/>
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="942 0" begin="0.3s" dur="1.5s" fill="freeze" calcMode="linear"/>
+  </g>
+  <rect x="921" y="28" width="11" height="23" fill="#c92d19" opacity="0">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.1s" begin="1.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
